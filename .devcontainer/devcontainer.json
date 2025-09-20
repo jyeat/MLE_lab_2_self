@@ -1,0 +1,17 @@
+  {
+      "name": "Lab 2 Dev Environment",
+      "dockerComposeFile": "../docker-compose.yaml",
+      "service": "jupyter",
+      "workspaceFolder": "/app",
+      "settings": {
+          "python.defaultInterpreterPath": "/usr/local/bin/python",
+          "python.linting.enabled": true,
+          "python.linting.pylintEnabled": true
+      },
+      "extensions": [
+          "ms-python.python",
+          "ms-toolsai.jupyter"
+      ],
+      "forwardPorts": [8888],
+      "postCreateCommand": "pip install -r requirements.txt"
+  }
