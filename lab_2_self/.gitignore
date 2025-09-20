@@ -1,0 +1,23 @@
+# Assignment specific - exclude datamart folder as required
+datamart/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Screenshots and temp files
+*.png
+*.jpg
+*.jpeg
+
+# IDE files
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
